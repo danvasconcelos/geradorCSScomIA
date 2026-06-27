@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador CSS IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Gerador CSS <span>com IA</span>⚡️</h1>
+            <p>Descreva e veja a mágica acontecer</p>
+        </header>
+
+        <section class="entrada">
+            <textarea rows="3" class="caixa-texto" placeholder="Descreva o que deseja criar..."></textarea>
+            <button class="botao-gerar" type="button">Gerar Código ⚡️</button>
+        </section>
+
+        <section class="resultado">
+            <article class="codigo-gerado">
+                <h2>Código Gerado</h2>
+                <pre class="bloco-codigo" aria-label="Código gerado"></pre>
+            </article>
+
+            <article class="resultado-previa">
+                <h2>Resultado</h2>
+                <iframe class="resultado-codigo" title="Visualização do resultado"></iframe>
+            </article>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
